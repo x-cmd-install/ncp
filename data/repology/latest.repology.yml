@@ -1,3 +1,13 @@
+- repo: slackbuilds
+  srcname: network/ncp
+  visiblename: network/ncp
+  version: 1.2.4
+  origversion: null
+  status: newest
+  maintainers:
+    - urchlay@slackware.uk
+  categories:
+    - network
 - repo: aur
   srcname: ncp
   binname: ncp
@@ -128,16 +138,6 @@
     - shimokawa@fsfe.org
   categories:
     - net
-- repo: slackbuilds
-  srcname: network/ncp
-  visiblename: network/ncp
-  version: 1.2.4
-  origversion: null
-  status: newest
-  maintainers:
-    - urchlay@slackware.uk
-  categories:
-    - network
 - repo: t2
   srcname: ncp
   visiblename: ncp
@@ -151,3 +151,27 @@
     - OpenSource
   categories:
     - extra/network
+- repo: vaur
+  srcname: ncp
+  binname: ncp
+  visiblename: ncp
+  version: 1.2.4
+  origversion: 1.2.4-1
+  status: newest
+  summary: A fast file copy tool for LANs
+  maintainers:
+    - noctux@aur
+  licenses:
+    - custom
+- repo: vaur
+  srcname: ncp-bin
+  binname: ncp-bin
+  visiblename: ncp-bin
+  version: 0.1.5
+  origversion: 0.1.5-1
+  status: outdated
+  summary: NCP is a file transfer utility that enables efficient copying of files to and from an NFS server.
+  maintainers:
+    - kha7iq@aur
+  licenses:
+    - MIT
